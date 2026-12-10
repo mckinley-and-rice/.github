@@ -81,10 +81,10 @@ branch would only add a second pull request per change.
 ## Our other organization
 
 [github.com/redrob-labs](https://github.com/redrob-labs) is ours too. It holds the open
-source products and research: Redrob OS, Code, Browser, Canvas, Film, Shape,
-CAD, Board, Grow, Eval, Image and UI.
+source products: Redrob Code, Canvas, Film, CAD and UI. Older projects there (OS, Browser,
+Eval, Image, Studio, Verify) are archived.
 
-The split is by audience, not by ownership. This organization is client and platform work and
+The split is by audience, not by ownership. This organization is product and platform work and
 is mostly private; `redrob-labs` is what we publish for people outside the company to use.
 
 **These defaults do not reach it.** GitHub health-file inheritance stops at the organization
@@ -92,5 +92,5 @@ boundary, so `redrob-labs` has its own
 [`.github`](https://github.com/redrob-labs/.github) repository supplying its health files. It
 does not duplicate the four documents in `docs/`; it links to them, because both organizations
 follow the same standards and a copy drifts. What it adds is what only applies there:
-[FORKS.md](https://github.com/redrob-labs/.github/blob/main/FORKS.md), the rules for the eight
+[FORKS.md](https://github.com/redrob-labs/.github/blob/main/FORKS.md), the rules for the
 repositories in that organization that are forks.

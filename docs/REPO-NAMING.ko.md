@@ -18,7 +18,7 @@ seers-api
 ```
 
 `<product>` 는 회사가 아니라 제품 계열입니다. 이 조직은 여러 제품 계열을 갖고 있어서 회사 접두어는
-아무것도 말해 주지 않습니다. 242개 저장소 전부에서 같기 때문입니다. 두 저장소를 구별해 주는 것은
+아무것도 말해 주지 않습니다. 모든 저장소에서 같을 것이기 때문입니다. 두 저장소를 구별해 주는 것은
 제품입니다.
 
 `<component>` 는 표면이나 서비스입니다. `web`, `api`, `mobile`, `android`, `ios`, `admin`,
@@ -31,7 +31,7 @@ seers-api
 ## 형제 조직
 
 [github.com/redrob-labs](https://github.com/redrob-labs) 도 우리 것이고, 그곳 저장소는 의도적으로
-다르게 생겼습니다. `redrob-code`, `redrob-browser`, `redrob-canvas`. 거기서는 제품 계열이 Redrob
+다르게 생겼습니다. `redrob-code`, `redrob-film`, `redrob-canvas`. 거기서는 제품 계열이 Redrob
 자체이고 저장소 하나가 제품 하나이므로, 형태는 컴포넌트 토큰이 없는 `redrob-<product>` 입니다.
 그 제품들이 웹 계층과 API 계층으로 나뉘지 않고 하나의 애플리케이션으로 출하되기 때문입니다.
 
@@ -42,19 +42,18 @@ seers-api
 ## 규칙
 
 **컴포넌트를 뒤에 둡니다.** `api-careerchat-jobs` 가 아니라 `careerchat-jobs-api` 입니다. 그러면
-알파벳 정렬이 제품을 한데 묶고, 242줄짜리 목록을 실제로 읽는 방식이 그것입니다. 오늘 측정한 값:
-91개가 컴포넌트 토큰으로 끝나고, 15개는 그렇지 않은데 전부 한 계열입니다(`redrob-ai-ms-*`,
-`redrob-ai-ui-*`, `redrob-ms-mail`, `redrob-ui-mail`). 이 규칙이 문서에 적힌 이유가 그 15개이고,
-그것들은 선례가 아니라 유예된 것입니다.
+알파벳 정렬이 제품을 한데 묶고, 긴 목록을 실제로 읽는 방식이 그것입니다. 2026년 9월에는
+15개가 이것을 어겼고 전부 한 계열이었습니다(`redrob-ai-ms-*`, `redrob-ai-ui-*`, `redrob-ms-mail`,
+`redrob-ui-mail`). 지금은 이 조직에 없습니다. 그 형태를 다시 만들지 마십시오.
 
-**소문자, 하이픈, 숫자.** 이름은 `^[a-z0-9]+(-[a-z0-9]+)*$` 에 맞아야 합니다. 기존 저장소 12개가
-그렇지 않고, 각 형태는 실제 비용을 냅니다.
+**소문자, 하이픈, 숫자.** 이름은 `^[a-z0-9]+(-[a-z0-9]+)*$` 에 맞아야 합니다. 2026년 9월에는
+저장소 12개가 그렇지 않았고, 각 형태는 실제 비용을 냅니다. 남은 것은 `redrob.ai` 하나입니다.
 
-| 형태 | 현재 예 | 비용 |
+| 형태 | 예전 예 | 비용 |
 |---|---|---|
 | 밑줄 | `jobs_scraper`, `redrob_ats_gaurav` | 정렬이 갈라지고 이름을 추측할 수 없게 됩니다. 아무도 밑줄을 첫 시도에 치지 않습니다. |
 | 대문자 | `Translack`, `ShortconV2` | git은 대소문자를 구분하고 macOS는 하지 않으므로, 클론이 원격과 달라질 수 있습니다. |
-| 점 | `careerchat.me`, `redrob.io` | 호스트명으로 읽히고, 점은 패키지 이름, 모듈 경로, DNS에서 의미를 갖습니다. |
+| 점 | `careerchat.me`, `redrob.io`, `redrob.ai` | 호스트명으로 읽히고, 점은 패키지 이름, 모듈 경로, DNS에서 의미를 갖습니다. |
 
 **사람 이름을 넣지 않습니다.** `redrob-ats-shreeti`, `redrob-hrms-tamil`,
 `redrob_ats_gaurav` 는 그때 작업하던 사람을 이름에 넣었습니다. 사람은 떠나고 이름은 남아 적극적으로
@@ -65,7 +64,7 @@ seers-api
 
 **`-new`, `-old`, `-poc`, `-test`, `-demo`, `-copy`, `-final` 을 쓰지 않습니다.** 이것들은 한
 순간을 서술하고, 순간은 지나가는데 이름은 남습니다. `devops-poc` 과 `marvel-demo-api` 는 둘 다
-아직 여기 있습니다. 저장소가 정말로 임시라면 설명에 그렇게 적고, 끝나면 아카이브하십시오.
+그 순간이 한참 지난 뒤에도 여기 남아 있었습니다. 저장소가 정말로 임시라면 설명에 그렇게 적고, 끝나면 아카이브하십시오.
 `-old` 에는 정당한 용도가 정확히 하나 있고, 아래에 적혀 있습니다.
 
 **공개 저장소의 비공개 짝에는 `-internal` 을 붙입니다.** 오픈소스 저장소를 발행하고 출하할 수 없는
@@ -97,7 +96,7 @@ Redrob Canvas is a modern, cross-platform, agentic graphics editor built with Ru
 
 | 축 | 예 |
 |---|---|
-| 제품 계열 | `redrob`, `careerchat`, `secondoffice` |
+| 제품 계열 | `redrob` |
 | 컴포넌트 | `desktop-app`, `browser-extension`, `cli`, `microservices` |
 | 도메인 | `graphics-editor`, `sql-client`, `identity-verification`, `evaluation` |
 | 주 언어와 런타임 | `rust`, `typescript`, `python`, `tauri`, `nextjs`, `electron` |
@@ -116,15 +115,15 @@ Redrob Canvas is a modern, cross-platform, agentic graphics editor built with Ru
 
 ### 현재 상태
 
-격차는 작지 않고, 한쪽으로 쏠려 있습니다.
+2026-12-10 에 아래 스크립트로 잰 값입니다. 보관된 저장소는 뺐습니다.
 
 | 조직 | 저장소 | 규칙 미달 |
 |---|---|---|
-| `redrob-labs` | 17 | 0 |
-| `mckinley-and-rice` | 241 | 237 |
+| `redrob-labs` | 6 | 1 |
+| `mckinley-and-rice` | 14 | 5 |
 
-`redrob-labs` 가 완비된 것은 공개이고 누군가 알아채기 때문입니다. 이 조직은 대부분 비공개라 아무도
-알아채지 않았습니다. 79%가 설명이 아예 없고 87%가 토픽이 없습니다.
+미달은 전부 토픽이 없는 것이고, 비공개 저장소 하나는 설명도 없습니다. 2026년 9월에는 이 조직에 저장소가
+241개 있었고 237개가 미달이었습니다.
 
 ### 검사
 
