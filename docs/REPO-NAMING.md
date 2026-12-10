@@ -113,8 +113,8 @@ Topics are lower case with hyphens; GitHub enforces that, so the shape is not up
 not add a topic that duplicates the name (`redrob-canvas` on `redrob-canvas`), and do not pad
 to look thorough: a topic exists to be clicked.
 
-**A fork names its upstream in a topic.** `opencode-fork`, `obscura`, `cadcraft`,
-`filmcraft`, `zeroclaw`. Someone deciding whether to trust a fork wants to know what it forked
+**A fork names its upstream in a topic.** `opencode-fork`, `obscura`, `filmcraft`,
+`zeroclaw`. Someone deciding whether to trust a fork wants to know what it forked
 before they read a line of it, and this is where they look first.
 
 **Set the homepage** for anything with a deployed URL. It renders next to the description and

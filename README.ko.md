@@ -77,7 +77,7 @@ health 파일을 기본 브랜치에서 읽으므로, 여기서 기본 브랜치
 ## 우리의 다른 조직
 
 [github.com/redrob-labs](https://github.com/redrob-labs) 도 우리 것입니다. 오픈소스 제품과 연구가
-거기에 있습니다. Redrob Code, Canvas, Film, CAD, UI. 예전 프로젝트(OS, Browser, Eval, Image,
+거기에 있습니다. Redrob Code, Canvas, Film, UI. 예전 프로젝트(OS, Browser, Eval, Image,
 Studio, Verify)는 보관(archive)되었습니다.
 
 나뉜 기준은 소유가 아니라 대상입니다. 이 조직은 제품 작업과 플랫폼 작업이고 대부분 비공개입니다.

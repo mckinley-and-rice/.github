@@ -81,7 +81,7 @@ branch would only add a second pull request per change.
 ## Our other organization
 
 [github.com/redrob-labs](https://github.com/redrob-labs) is ours too. It holds the open
-source products: Redrob Code, Canvas, Film, CAD and UI. Older projects there (OS, Browser,
+source products: Redrob Code, Canvas, Film and UI. Older projects there (OS, Browser,
 Eval, Image, Studio, Verify) are archived.
 
 The split is by audience, not by ownership. This organization is product and platform work and
