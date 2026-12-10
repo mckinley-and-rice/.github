@@ -77,10 +77,10 @@ health 파일을 기본 브랜치에서 읽으므로, 여기서 기본 브랜치
 ## 우리의 다른 조직
 
 [github.com/redrob-labs](https://github.com/redrob-labs) 도 우리 것입니다. 오픈소스 제품과 연구가
-거기에 있습니다. Redrob OS, Code, Browser, Canvas, Film, Shape, CAD, Board, Grow, Eval,
-Image, UI.
+거기에 있습니다. Redrob Code, Canvas, Film, CAD, UI. 예전 프로젝트(OS, Browser, Eval, Image,
+Studio, Verify)는 보관(archive)되었습니다.
 
-나뉜 기준은 소유가 아니라 대상입니다. 이 조직은 고객 작업과 플랫폼 작업이고 대부분 비공개입니다.
+나뉜 기준은 소유가 아니라 대상입니다. 이 조직은 제품 작업과 플랫폼 작업이고 대부분 비공개입니다.
 `redrob-labs` 는 회사 밖 사람들이 쓰도록 우리가 발행하는 것입니다.
 
 **이 기본값은 그곳에 닿지 않습니다.** GitHub health file 상속은 조직 경계에서 멈추므로
@@ -88,4 +88,4 @@ Image, UI.
 공급합니다. `docs/` 의 네 문서를 복제하지 않고 링크합니다. 두 조직이 같은 표준을 따르고 사본은
 갈라지기 때문입니다. 그곳이 추가하는 것은 그곳에만 적용되는 것,
 [FORKS.md](https://github.com/redrob-labs/.github/blob/main/FORKS.md) 입니다. 그 조직에서 포크인
-저장소 여덟 개를 위한 규칙입니다.
+저장소를 위한 규칙입니다.

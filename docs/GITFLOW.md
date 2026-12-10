@@ -26,7 +26,8 @@ We do not use `master`.
 **One kind of repository inverts this.** In an organization's `.github` repository, GitHub
 serves the community health files from the default branch, so the default branch is the
 surface published to every repository in the organization rather than the contributors' view.
-There, `main` is the default and `develop` still integrates. The reason above is what produces
+There, `main` is the default and only branch: the repository holds documents with nothing
+to build or release, so changes go straight into `main` by pull request. The reason above is what produces
 that answer, so it is not an exception to the rule but an application of it.
 
 **Changing the default branch is a breaking change to CI.** A workflow filtered on

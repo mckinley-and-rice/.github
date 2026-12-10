@@ -18,7 +18,7 @@ seers-api
 ```
 
 `<product>` is the product family, not the company. This organization holds many product
-families, so a company prefix would say nothing: it is the same for all 242 repositories.
+families, so a company prefix would say nothing: it would be the same on every repository.
 The product is what tells two repositories apart.
 
 `<component>` is the surface or service: `web`, `api`, `mobile`, `android`, `ios`, `admin`,
@@ -31,7 +31,7 @@ The product is what tells two repositories apart.
 ## The sibling organization
 
 [github.com/redrob-labs](https://github.com/redrob-labs) is ours too, and its repositories
-look different on purpose: `redrob-code`, `redrob-browser`, `redrob-canvas`. There the product
+look different on purpose: `redrob-code`, `redrob-film`, `redrob-canvas`. There the product
 family is Redrob itself and each repository is one product, so the shape is
 `redrob-<product>` with no component token, because each of those products ships as one
 application rather than as a web tier and an API tier.
@@ -44,19 +44,20 @@ company prefix.
 ## Rules
 
 **Put the component last.** `careerchat-jobs-api`, not `api-careerchat-jobs`. Alphabetical
-sort then groups a product together, which is how anyone actually reads a 242-entry list.
-Measured today: 91 repositories end in a component token, and 15 do not, all of them in one
-family (`redrob-ai-ms-*`, `redrob-ai-ui-*`, `redrob-ms-mail`, `redrob-ui-mail`). Those 15
-are the reason this rule is written down; they are grandfathered, not a precedent.
+sort then groups a product together, which is how anyone actually reads a long list.
+In September 2026, 15 repositories broke this, all in one family (`redrob-ai-ms-*`,
+`redrob-ai-ui-*`, `redrob-ms-mail`, `redrob-ui-mail`). They are no longer in this
+organization; do not bring the shape back.
 
-**Lower case, hyphens, digits.** The name must match `^[a-z0-9]+(-[a-z0-9]+)*$`. Twelve
-existing repositories do not, and each form costs something real:
+**Lower case, hyphens, digits.** The name must match `^[a-z0-9]+(-[a-z0-9]+)*$`. In
+September 2026 twelve repositories did not, and each form costs something real. `redrob.ai` is the
+one left:
 
-| Form | Examples today | What it costs |
+| Form | Examples we had | What it costs |
 |---|---|---|
 | Underscore | `jobs_scraper`, `redrob_ats_gaurav` | Splits sorting and makes the name unguessable: nobody types the underscore on the first try. |
 | Upper case | `Translack`, `ShortconV2` | Git is case-sensitive and macOS is not, so a clone can differ from the remote. |
-| Dot | `careerchat.me`, `redrob.io` | Reads as a hostname, and a dot is meaningful in package names, module paths and DNS. |
+| Dot | `careerchat.me`, `redrob.io`, `redrob.ai` | Reads as a hostname, and a dot is meaningful in package names, module paths and DNS. |
 
 **No person's name.** `redrob-ats-shreeti`, `redrob-hrms-tamil` and `redrob_ats_gaurav`
 name whoever was working on them. The person moves on and the name is then actively
@@ -66,9 +67,9 @@ misleading. Name the branch after a person if you must; never the repository.
 expensive (below). A version lives in tags and releases, which are made for it.
 
 **No `-new`, `-old`, `-poc`, `-test`, `-demo`, `-copy`, `-final`.** These describe a moment,
-and the moment passes while the name stays. `devops-poc` and `marvel-demo-api` are both
-still here. If a repository is genuinely temporary, say so in its description and archive it
-when it is done. `-old` has exactly one legitimate use, described below.
+and the moment passes while the name stays. `devops-poc` and `marvel-demo-api` both
+stayed here long after their moment. If a repository is genuinely temporary, say so in its
+description and archive it when it is done. `-old` has exactly one legitimate use, described below.
 
 **Suffix `-internal` for the private counterpart of a public repository.** When an open
 source repository is published and a private tree is kept for the parts that cannot ship,
@@ -82,7 +83,7 @@ direction or the other. Rename it before publishing, not after.
 
 ## Description and topics
 
-A name alone does not find a repository in a list of 241. The description and the topics are
+A name alone does not find a repository in a long list. The description and the topics are
 what make one findable, and both are required.
 
 **Every repository has a description.** One sentence, present tense, saying what the thing is
@@ -102,7 +103,7 @@ empty description and `TODO` cost the same and one of them looks deliberate.
 
 | Axis | Examples |
 |---|---|
-| Product family | `redrob`, `careerchat`, `secondoffice` |
+| Product family | `redrob` |
 | Component | `desktop-app`, `browser-extension`, `cli`, `microservices` |
 | Domain | `graphics-editor`, `sql-client`, `identity-verification`, `evaluation` |
 | Primary language and runtime | `rust`, `typescript`, `python`, `tauri`, `nextjs`, `electron` |
@@ -121,15 +122,15 @@ saves a round trip through the README.
 
 ### The state of this today
 
-The gap is not small, and it is one-sided:
+Measured on 2026-12-10 with the script below, archived repositories skipped:
 
 | Organization | Repositories | Failing the rule |
 |---|---|---|
-| `redrob-labs` | 17 | 0 |
-| `mckinley-and-rice` | 241 | 237 |
+| `redrob-labs` | 6 | 1 |
+| `mckinley-and-rice` | 14 | 5 |
 
-`redrob-labs` is complete because it is public and someone would notice. This organization is
-mostly private, so nobody noticed: 79% have no description at all and 87% have no topics.
+Every failure is missing topics; one private repository also has no description. In
+September 2026 this organization had 241 repositories and 237 failed.
 
 ### Checking it
 
