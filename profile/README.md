@@ -21,7 +21,6 @@ where our open source products live:
 | [redrob-code](https://github.com/redrob-labs/redrob-code) | AI coding agent for the terminal, with Korean as a first-class locale |
 | [redrob-canvas](https://github.com/redrob-labs/redrob-canvas) | Agentic graphics editor in Rust and Qt Quick |
 | [redrob-film](https://github.com/redrob-labs/redrob-film) | Agentic video editor: describe the cut and let the agent make it |
-| [redrob-cad](https://github.com/redrob-labs/redrob-cad) | Parametric 3D modeller with an agent that helps design parts |
 | [redrob-ui](https://github.com/redrob-labs/redrob-ui) | Redrob Group Design System 2026 as typed React components and tokens |
 
 The split is by audience rather than ownership: this organization is product and platform

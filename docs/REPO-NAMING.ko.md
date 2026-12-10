@@ -106,7 +106,7 @@ Redrob Canvas is a modern, cross-platform, agentic graphics editor built with Ru
 토픽(`redrob-canvas` 에 `redrob-canvas`)은 넣지 말고, 충실해 보이려고 개수를 채우지 마십시오. 토픽은
 클릭되기 위해 존재합니다.
 
-**포크는 상류를 토픽으로 밝힙니다.** `opencode-fork`, `obscura`, `cadcraft`, `filmcraft`,
+**포크는 상류를 토픽으로 밝힙니다.** `opencode-fork`, `obscura`, `filmcraft`,
 `zeroclaw`. 포크를 믿을지 판단하는 사람은 코드를 한 줄 읽기 전에 무엇을 포크했는지 알고 싶어 하고,
 가장 먼저 보는 곳이 여기입니다.
 
