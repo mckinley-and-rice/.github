@@ -1,7 +1,7 @@
 ## Redrob Inc.
 
 Redrob Inc. (formerly McKinley Rice, Inc.) makes professional-grade AI affordable across
-borders: [Redrob Chat](https://chat.redrob.ai/), Desktop, [Console](https://console.redrob.ai/)
+borders: [Redrob Chat](https://chat.redrob.ai/), [Code](https://github.com/redrob-labs/redrob-code), [Console](https://console.redrob.ai/)
 and [Labs](https://labs.redrob.ai/). See [redrob.ai](https://redrob.ai/).
 
 Most of what we work on lives in private repositories. What is public is here:
